@@ -1,0 +1,249 @@
+/* = ESTILO GLOBAL  = */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #4b2222, #020617 70%);
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =  NAVBAR = */
+
+.navbar {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.navbar-brand {
+    letter-spacing: 1px;
+    font-size: 1.3rem;
+}
+
+
+/* =  TITULOS = */
+
+h1 {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+
+/* = TARJETAS  = */
+
+.card {
+    border: 1px solid rgba(255, 255, 255, .05);
+    border-radius: 20px;
+
+    background: rgba(15, 23, 42, .75);
+    backdrop-filter: blur(12px);
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, .6);
+
+    transition: all .25s ease;
+}
+
+.repo-card {
+    background: linear-gradient(145deg, #6b4b11, #1f0202);
+}
+
+/* TEXTO DENTRO DE TARJETAS */
+.card-body {
+    color: #e2e8f0;
+}
+
+/* títulos dentro de tarjetas */
+.card h2,
+.card h5 {
+    color: #f1f5f9;
+}
+
+/* descripciones */
+.card p {
+    color: #cbd5e1;
+}
+
+/* badges */
+.card .badge {
+    background: #0ea5e9;
+    color: #022c22;
+    font-weight: 500;
+}
+
+
+/* = PERFIL  = */
+
+#perfil {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+
+#perfil .card {
+
+    width: 100%;
+    max-width: 400px;
+    min-width: 200px;
+
+    margin: 0 auto;
+
+    padding: 30px;
+    border-radius: 20px;
+
+    background: linear-gradient(145deg, #6983ad, #071243);
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.65),
+        inset 0 0 0 1px rgba(255, 255, 255, .04);
+
+    transition: transform .25s ease;
+}
+
+
+#perfil .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+
+/* hover elegante */
+#perfil .card:hover {
+    transform: translateY(-6px);
+}
+
+
+/* = AVATAR  = */
+
+#perfil img {
+
+    margin-left: auto;
+    margin-right: auto;
+
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid rgba(56, 189, 248, .35);
+
+    box-shadow:
+        0 0 35px rgba(56, 189, 248, .35),
+        0 15px 45px rgba(0, 0, 0, .8);
+
+    margin-bottom: 15px;
+}
+
+#perfil h2 {
+    font-weight: 700;
+    letter-spacing: .5px;
+    max-width: 90%;
+}
+
+#perfil h2,
+#perfil p {
+    word-break: normal;
+    overflow-wrap: break-word;
+}
+
+
+/* = REPOS (ANIMACIÓN)  = */
+
+.repo-card {
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.repo-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 20px 40px rgba(0, 0, 0, .35);
+}
+
+.repo-date {
+    font-size: .85rem;
+    color: #94a3b8;
+    margin-bottom: 10px;
+}
+
+
+/* = BOTONES  = */
+
+.btn-info {
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.btn-outline-light,
+.btn-outline-info {
+    border-radius: 12px;
+}
+
+.btn:active {
+    transform: scale(.96);
+}
+
+
+/* = SEGUIDORES  = */
+
+.follower {
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.follower:hover {
+    transform: scale(1.15);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .5);
+}
+
+
+/* = PAGINACION  = */
+
+#prev:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+
+
+/* = SCROLLBAR  = */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+
+/* = RESPONSIVE  = */
+
+@media(max-width:768px) {
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .repo-card:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+}
